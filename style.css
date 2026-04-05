@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  background: #000;
+  color: white;
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.start-screen {
+  text-align: center;
+}
+
+button {
+  font-size: 26px;
+  padding: 15px 40px;
+  border: none;
+  border-radius: 10px;
+  background: rgb(12, 174, 120);
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  transform: scale(1.1);
+}
+
+.game {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+}
+
+.question {
+  font-size: 50px;
+  margin-bottom: 30px;
+}
+
+.ans-row {
+  display: flex;
+}
+
+.answer {
+  width: 70px;
+  height: 70px;
+  border-radius: 10px;
+  border: 2px solid white;
+  margin: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  cursor: pointer;
+  transition: 0.2s;
+  background: black;
+}
+
+.answer:hover {
+  background: rgb(178, 38, 178);
+  transform: scale(1.1);
+}
+
+.correct {
+  background: rgb(31, 199, 137);
+  color: white;
+  border: 3px solid rgb(12, 168, 98);
+  box-shadow: 0 0 15px rgb(12, 168, 98);
+  transform: scale(1.15);
+}
+
+.wrong {
+  background: rgb(221, 70, 70);
+  color: white;
+  border: 3px solid rgb(182, 20, 20);
+  box-shadow: 0 0 15px rgb(182, 20, 20);
+  transform: scale(1.15);
+}
+
+.correct::after {
+  content: "✓";
+}
+
+.wrong::after {
+  content: "✕";
+}
